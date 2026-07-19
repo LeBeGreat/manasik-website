@@ -10,7 +10,7 @@ export const data = new SlashCommandBuilder()
   .addIntegerOption((opt) => opt.setName('page').setDescription('رقم الصفحة').setMinValue(1));
 
 export async function execute(interaction) {
-  const queue = requireQueue(interaction);
+  const queue = requireQueue(interaction, { dj: false });
   if (!queue) return;
 
   const tracks = queue.tracks.toArray();

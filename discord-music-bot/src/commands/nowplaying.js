@@ -7,7 +7,7 @@ export const data = new SlashCommandBuilder()
   .setDescription('عرض الأغنية الحالية مع شريط التقدم');
 
 export async function execute(interaction) {
-  const queue = requireQueue(interaction);
+  const queue = requireQueue(interaction, { dj: false });
   if (!queue) return;
 
   const track = queue.currentTrack;

@@ -23,10 +23,17 @@ export async function execute(interaction) {
         '`/loop` — تكرار (أغنية / قائمة / تشغيل تلقائي)',
         '`/jump` `/remove` `/clear` — قفز / حذف / مسح',
         '',
+        '**قوائمك المحفوظة**',
+        '`/playlist create` — إنشاء قائمة خاصة فيك',
+        '`/playlist add` — حفظ أغنية (بدون تحديد = اللي شغالة الآن)',
+        '`/playlist play` — تشغيل قائمة محفوظة',
+        '`/playlist list` `/playlist show` `/playlist remove` `/playlist delete`',
+        '',
         '**إضافات**',
         '`/volume` — مستوى الصوت',
         '`/filter` — فلاتر صوتية (Bassboost, Nightcore, 8D...)',
         '`/lyrics` — كلمات الأغنية',
+        '`/dj` — تحديد رتبة DJ للتحكم (للأدمن)',
       ].join('\n'),
     )
     .setFooter({ text: 'استمتع! 🎶' });
